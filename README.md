@@ -15,9 +15,14 @@ Welcome to the **JavaScript Foundation & Logic Building Assignment**!
 
 ---
 
+
+
+
+
+
 #  Problems
 
-## 1 Odd or Even Counter
+## 1. Odd or Even Counter
 
 ###  Description
 
@@ -43,7 +48,11 @@ Even: 4, Odd: 3
 
 ---
 
-##  2 Reverse a String
+
+
+
+
+##  2. Reverse a String
 
 ###  Description
 
@@ -67,7 +76,12 @@ Direct `.reverse()` method ব্যবহার না করে `for` loop দ
 
 ---
 
-## 3 Student Grading System
+
+
+
+
+
+## 3. Student Grading System
 
 ###  Description
 
@@ -101,7 +115,11 @@ Rayat got Grade: A+
 
 ---
 
-## 4 Find the Largest Number
+
+
+
+
+## 4. Find the Largest Number
 
 ### Description
 
@@ -130,7 +148,11 @@ Rayat got Grade: A+
 
 ---
 
-## 5 Remove Duplicate Items
+
+
+
+
+## 5. Remove Duplicate Items
 
 ###  Description
 
@@ -154,7 +176,12 @@ JavaScript-এর array methods অথবা `Set` ব্যবহার কর�
 
 ---
 
-## 6 Shopping Cart Total Price
+
+
+
+
+
+## 6. Shopping Cart Total Price
 
 ### escription
 
@@ -190,7 +217,12 @@ Dynamicভাবে total calculate করতে হবে। অর্থাৎ
 
 ---
 
-## 7 Count Vowels in a Sentence
+
+
+
+
+
+## 7. Count Vowels in a Sentence
 
 ### Description
 
@@ -225,7 +257,11 @@ Uppercase এবং lowercase উভয়ই consider করতে হবে।
 
 ---
 
-## 8 Filter Adult Users
+
+
+
+
+## 9. Filter Adult Users
 
 ### Description
 
@@ -235,7 +271,7 @@ Uppercase এবং lowercase উভয়ই consider করতে হবে।
 
 ### Input
 
-```js
+``` js
 [
   { name: "Rahim", age: 16 },
   { name: "Karim", age: 22 },
@@ -246,7 +282,7 @@ Uppercase এবং lowercase উভয়ই consider করতে হবে।
 
 ###  Expected Output
 
-```js
+``` js
 [
   { name: "Karim", age: 22 },
   { name: "Sara", age: 25 }
@@ -259,7 +295,11 @@ Uppercase এবং lowercase উভয়ই consider করতে হবে।
 
 ---
 
-## 9 Capitalize the First Letter of Each Word
+
+
+
+
+## 9. Capitalize the First Letter of Each Word
 
 ###  Description
 
@@ -309,6 +349,10 @@ javascript-foundation-assignment/
 প্রতিটি problem-এর solution আলাদা `.js` file-এ রাখতে হবে।
 
 ---
+
+
+
+
 
 #  Rules & Regulations
 
