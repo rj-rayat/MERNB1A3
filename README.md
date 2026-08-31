@@ -17,7 +17,7 @@ Welcome to the **JavaScript Foundation & Logic Building Assignment**!
 
 #  Problems
 
-## Odd or Even Counter
+## 1 Odd or Even Counter
 
 ###  Description
 
@@ -43,7 +43,7 @@ Even: 4, Odd: 3
 
 ---
 
-##  Reverse a String
+##  2 Reverse a String
 
 ###  Description
 
@@ -55,7 +55,7 @@ Even: 4, Odd: 3
 "javascript"
 ```
 
-### Expected Output
+###  Expected Output
 
 ```text
 "tpircsavaj"
@@ -67,7 +67,7 @@ Direct `.reverse()` method ব্যবহার না করে `for` loop দ
 
 ---
 
-##  Student Grading System
+## 3 Student Grading System
 
 ###  Description
 
@@ -101,7 +101,7 @@ Rayat got Grade: A+
 
 ---
 
-## Find the Largest Number
+## 4 Find the Largest Number
 
 ### Description
 
@@ -130,7 +130,7 @@ Rayat got Grade: A+
 
 ---
 
-## Remove Duplicate Items
+## 5 Remove Duplicate Items
 
 ###  Description
 
@@ -154,7 +154,7 @@ JavaScript-এর array methods অথবা `Set` ব্যবহার কর�
 
 ---
 
-## Shopping Cart Total Price
+## 6 Shopping Cart Total Price
 
 ### escription
 
@@ -190,7 +190,7 @@ Dynamicভাবে total calculate করতে হবে। অর্থাৎ
 
 ---
 
-## Count Vowels in a Sentence
+## 7 Count Vowels in a Sentence
 
 ### Description
 
@@ -225,7 +225,7 @@ Uppercase এবং lowercase উভয়ই consider করতে হবে।
 
 ---
 
-## Filter Adult Users
+## 8 Filter Adult Users
 
 ### Description
 
@@ -259,7 +259,7 @@ Uppercase এবং lowercase উভয়ই consider করতে হবে।
 
 ---
 
-## Capitalize the First Letter of Each Word
+## 9 Capitalize the First Letter of Each Word
 
 ###  Description
 
